@@ -1,0 +1,117 @@
+<!Doctype html>
+<html lang="fr">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="bienvenue dans mon site web de présentation Découvrezles différentes sections dans les pages ci-dessous.">
+        <link rel="stylesheet" href="css/style_div.css">
+        <title>site de projet personnel</title>
+    </head>
+    <body>
+        <!-- Bandeau principal -->
+        <header id="bandeau">
+            <h1>Site web du projet personnel</h1>
+            <div style="position: absolute; top: 10px; right: 20px;">
+                <button onclick="afficherFormulaire('inscription')">S'inscrire</button>
+                <button onclick="afficherFormulaire('connexion')">Se connecter</button>
+            </div>
+        </header>
+    
+        <!-- Menu principal -->
+        <nav id="menu">
+            <div id="menuhaut">
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="html/cv.html">CV</a></li>
+                    <li><a href="html/famille.html">Famille</a></li>
+                    <li><a href="html/loisirs.html">loisirs</a></li>
+                    <li><a href="html/sport.html">Sport</a></li>
+                </ul>
+            </div>
+    
+            <div id="menubas">
+                <ul>
+                    <li><a href="html/vidéos.html">vidéos</a></li>
+                    <li><a href="html/beaux art.html">beaux art</a></li>
+                </ul>
+            </div>
+        </nav>
+    
+        <!-- Contenu principal -->
+        <main id="contenu">
+            <h2>Bienvenue dans mon site web</h2>
+            <p>Ceci est la page d'accueil de mon site. Découvrez les différentes sections en explorant les menus ci-dessus.</p>
+        </main>
+    
+        <!-- Galerie d'images -->
+        <section id="galerie">
+            <h2>Galerie d'images</h2>
+            <div class="grille-images">
+                <div class="image-item">
+                    <img src="image/cv.jpeg" alt="CV">
+                    <p>Découvrez à partir de mon cv un apercue de mon savoir faire en therme de competence professionnel et de mon experience.</p>
+                </div>
+                <div class="image-item">
+                    <img src="image/famille.webp" alt="Famille">
+                    <p>Découvrez un apercue des menbres de ma famille et ainsi de ma personne.</p>
+                </div>
+                <div class="image-item">
+                    <img src="image/loisirs.jpeg" alt="loisirs">
+                    <p>découvrez en un mot un apercue de mes loisirs préférées tous comme mon passe temps favori.</p>
+                </div>
+                <div class="image-item">
+                    <img src="image/sport.jpeg" alt="Sport">
+                    <p>Explorez le monde sportives, ainsi que tout activités  et comment je reste en forme.</p>
+                </div>
+                <div class="image-item">
+                    <img src="image/vidéos.png" alt="vidéos">
+                    <p>découvrez une vidéos de la fameuse série peanky blinders tout en passent un moment de détente.</p>
+                </div>
+                <div class="image-item">
+                    <img src="image/beaux art.jpg" alt="beaux art">
+                    <p>Explorez l'univers incroyable de l'art et des beauté naturel ainsi de ses aspets qui l'entoure.</p>
+                </div>
+    
+       
+    
+        <!-- Formulaire d'inscription -->
+        <div id="overlay" onclick="cacherFormulaires()"></div>
+    
+        <div id="formulaire-inscription">
+            <h3>Inscription</h3>
+            <form>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" name="password" required>
+                
+                <button type="submit">S'inscrire</button>
+            </form>
+            <button onclick="cacherFormulaires()">Annuler</button>
+        </div>
+    
+        <!-- Formulaire de connexion -->
+        <div id="formulaire-connexion">
+            <h3>Connexion</h3>
+            <form>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" name="password" required>
+                
+                <button type="submit">Se connecter</button>
+            </form>
+            <button onclick="cacherFormulaires()">Annuler</button>
+        </div>
+    
+        <!-- Script JavaScript -->
+        <script src="/javascript/jscript_global.js"></script>
+    </body>
+    </html>
+    

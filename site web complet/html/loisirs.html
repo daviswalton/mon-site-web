@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apprenez les bases du Python et développez des compétences en programmation.">
+    <title>section loisirs</title>
+    <link rel="stylesheet" href="../css/style_div.css" type="text/css">
+</head>
+<body>
+    <!-- Bandeau principal -->
+    <header id="bandeau">
+        <h1>bienvenue dans la section loisirs</h1>
+        <p>Explorez vous et moi ensemble les différentes loisirs des paysages comme vous les aimez rien que pour vous</p>
+        <div style="position: absolute; top: 10px; right: 20px;">
+            <button onclick="afficherFormulaire('inscription')">S'inscrire</button>
+            <button onclick="afficherFormulaire('connexion')">Se connecter</button>
+        </div>
+    </header>
+
+    <!-- Menu principal -->
+    <nav id="menu">
+        <div id="menuhaut">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="famille.html">Famille</a></li>
+                <li><a href="loisirs.html">loisirs</a></li>
+                <li><a href="sport.html">Sport</a></li>
+            </ul>
+        </div>
+        <div id="menubas">
+            <ul>
+                <li><a href="vidéos.html">vidéos</a></li>
+                <li><a href="beaux art.html">beaux art</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main id="contenu">
+        
+        <section id="image">
+            <h2>image sublimissime</h2>
+            <p>Voici des image de détente et de loisirs pour destressez et profiter de votre calme</p>
+            <img src="../Nouveau dossier/vignes.jpg">
+            <img src="../Nouveau dossier/phare.JPG">
+            <img src="../Nouveau dossier/ocean.jpg">
+            <img src="../Nouveau dossier/repas.JPG">
+    
+                Votre navigateur ne prend pas en charge la vidéo.
+        </section>
+
+
+     <!-- Formulaire d'inscription -->
+     <div id="overlay" onclick="cacherFormulaires()"></div>
+
+     <div id="formulaire-inscription">
+         <h3>Inscription</h3>
+         <form>
+             <label for="nom">Nom</label>
+             <input type="text" id="nom" name="nom" required>
+             
+             <label for="email">Email</label>
+             <input type="email" id="email" name="email" required>
+             
+             <label for="password">Mot de passe</label>
+             <input type="password" id="password" name="password" required>
+             
+             <button type="submit">S'inscrire</button>
+         </form>
+         <button onclick="cacherFormulaires()">Annuler</button>
+     </div>
+ 
+     <!-- Formulaire de connexion -->
+     <div id="formulaire-connexion">
+         <h3>Connexion</h3>
+         <form>
+             <label for="email">Email</label>
+             <input type="email" id="email" name="email" required>
+             
+             <label for="password">Mot de passe</label>
+             <input type="password" id="password" name="password" required>
+             
+             <button type="submit">Se connecter</button>
+         </form>
+         <button onclick="cacherFormulaires()">Annuler</button>
+     </div>
+ 
+     <script src="../javascript/jscript_global.js"></script>
+</body>
+</html>

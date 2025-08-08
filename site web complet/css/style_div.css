@@ -1,0 +1,1020 @@
+/* Global styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 10px 0;
+    text-align: center;
+}
+
+p {
+    margin: 10px 0;
+    padding: 0 15px;
+    text-align: justify;
+}
+
+/* Header */
+header#bandeau {
+    background: linear-gradient(45deg, #ff5722, #ff0000);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+header#bandeau h1 {
+    font-size: 2.5rem;
+}
+
+/* Navigation */
+nav#menu {
+    position: sticky;
+    top: 0;
+    background: #654caf; /* Vert vif */
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav#menu ul li {
+    margin: 0 15px;
+}
+
+nav#menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav#menu ul li a:hover,
+nav#menu ul li a.active {
+    color: #ffeb3b; /* Jaune vif */
+    text-decoration: underline;
+}
+
+/* Sections */
+main#contenu {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+section#galerie {
+    padding: 40px 15px;
+    background: #03f4f4; /* Bleu vif */
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+/* Grid layout for images */
+.grille-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-item {
+    text-align: center;
+    background: white;
+    border: 2px solid #ff9800; /* Orange vif */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.image-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.image-item img {
+    max-width: 100%;
+    height: auto;
+    border-bottom: 2px solid #ff5722; /* Rouge vif */
+}
+
+.image-item p {
+    padding: 10px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* Video background */
+#background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.6;
+}
+
+/* Footer */
+footer#piedpage {
+    background: #b73a3a; /* Violet vif */
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+footer#piedpage ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+footer#piedpage ul li {
+    margin: 5px 0;
+}
+
+footer#piedpage ul li a {
+    color: #ffeb3b; /* Jaune vif */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer#piedpage ul li a:hover {
+    color: #ff5722; /* Rouge vif */
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    nav#menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .grille-images {
+        grid-template-columns: 1fr;
+    }
+}
+/* Contenu principal */
+main {
+    padding: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Section introduction */
+#introduction {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#introduction img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #4caf50;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Section vidéo */
+#video {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#video video {
+    max-width: 100%;
+    border: 3px solid #ff9800;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Section pourquoi apprendre */
+#pourquoi-apprendre {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#pourquoi-apprendre ul {
+    list-style: disc;
+    margin: 0;
+    padding: 0 20px;
+}
+
+#pourquoi-apprendre ul li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+/* Section exemple */
+/* Style pour la section exemple de code */
+#exemple {
+    margin: 20px 0;
+}
+
+#exemple pre {
+    background-color: #f4f4f4; /* Fond clair pour le code */
+    color: #b31717; /* Couleur du texte */
+    padding: 20px;
+    border-radius: 5px;
+    overflow-x: auto; /* Pour les codes longs qui nécessitent un défilement horizontal */
+    font-family: Consolas, "Courier New", monospace; /* Police monospace pour le code */
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#exemple code {
+    white-space: pre-wrap; /* Garde les retours à la ligne dans le code */
+}
+
+#exemple button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Couleur de fond pour le bouton */
+    color: white; /* Couleur du texte du bouton */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#exemple button:hover {
+    background-color: #45a049; /* Effet au survol du bouton */
+}
+
+
+/* Section ressources */
+#ressources {
+    margin-bottom: 30px;
+}
+
+#ressources ul {
+    list-style: none;
+    padding: 0;
+}
+
+#ressources ul li {
+    margin-bottom: 10px;
+}
+
+#ressources ul li a {
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#ressources ul li a:hover {
+    text-decoration: underline;
+}
+
+#menu {
+    opacity: 0; /* Rendre invisible */
+    transition: opacity 0.3s ease; /* Transition douce */
+}
+
+#menu:hover {
+    opacity: 1; /* Rendre visible au survol */
+}
+
+/* Style pour le contenu principal */
+#contenu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#contenu img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#contenu video {
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+}
+
+#contenu h2 {
+    color: #007BFF;
+    margin-bottom: 15px;
+}
+
+#contenu p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+#contenu ul {
+    margin-left: 20px;
+    list-style: disc;
+}
+
+#contenu pre {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+    border: 1px solid #ddd;
+}
+
+/* Style général pour la page apprendre SQL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: #4CAF50;
+    color: white;
+    padding: 30px 0;
+}
+
+#menu {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+#menu a:hover {
+    background-color: #575757;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #4CAF50;
+}
+
+pre {
+    background-color: #e6e6e6;
+    padding: 20px;
+    border-radius: 5px;
+    font-family: Consolas, "Courier New", monospace;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Style général pour la page Apprendre Python */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: #306998;
+    color: white;
+    padding: 30px 0;
+}
+
+#menu {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+#menu a:hover {
+    background-color: #575757;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #306998;
+}
+
+pre {
+    background-color: #e6e6e6;
+    padding: 20px;
+    border-radius: 5px;
+    font-family: Consolas, "Courier New", monospace;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Bandeau principal */
+#bandeau {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#bandeau h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+#bandeau p {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background-color: #ff6700;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #e55a00;
+}
+
+/* Menu principal */
+#menu {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#menu li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+#menu a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+
+/* Contenu */
+#contenu {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+#contenu h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#contenu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#contenu li {
+    margin-bottom: 20px;
+}
+
+/* Profil */
+#profil {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+#profil .photo-profil {
+    max-width: 200px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.profil-contenu p {
+    font-size: 1.
+
+ }
+
+ /* Section Présentation Famille */
+#presentation-famille {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#presentation-famille h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#presentation-famille p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+#presentation-famille img {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Galerie Photos */
+#galerie-famille {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+#galerie-famille img {
+    width: 48%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Histoire */
+#histoire-famille {
+    margin-bottom: 40px;
+}
+
+#histoire-famille h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#histoire-famille p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+/* Section Vidéo Souvenir */
+#video-famille {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#video-famille h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#video-famille p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+#video-famille video {
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    #galerie-famille {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #galerie-famille img {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    #video-famille video {
+        width: 50%;
+    }
+}
+
+/* style_news.css */
+
+/* Contenu principal */
+#contenu {
+    padding: 20px;
+}
+
+/* Section des actualités */
+#actualites {
+    margin-bottom: 40px;
+}
+
+.article {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.titre-article {
+    font-size: 1.5rem;
+    color: #007BFF;
+    margin: 0;
+}
+
+.resume-article {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 10px 0;
+}
+
+.voir-plus {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+.voir-plus:hover {
+    background-color: #0056b3;
+}
+
+/* Section vidéo */
+#video {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#video video {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section galerie d'images */
+#galerie {
+    margin-top: 40px;
+    text-align: center;
+}
+
+#galerie h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Conteneur des images */
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Style des images */
+.image {
+    width: 200px; /* Ajuste la largeur des images */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.image:hover {
+    transform: scale(1.05); /* Zoom léger au survol */
+}
+#video {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#video video {
+    max-width: 50%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#contenu {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#actualites-sport {
+    margin-bottom: 40px;
+}
+
+.article {
+    margin-bottom: 20px;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.titre-article {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.resume-article {
+    font-size: 1.2em;
+    color: #333;
+}
+
+.voir-plus {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.voir-plus:hover {
+    background-color: #0056b3;
+}
+
+#galerie {
+    margin-bottom: 40px;
+}
+
+.image-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.image {
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#video {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#video video {
+    max-width: 50%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Pour la page d'accueil */
+body.home {
+    background-image: url('../images/accueil-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page CV */
+body.cv {
+    background-image: url('../images/cv-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Famille */
+body.famille {
+    background-image: url('../images/famille-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page News */
+body.news {
+    background-image: url('../images/news-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Sport */
+body.sport {
+    background-image: url('../images/sport-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Apprendre JavaScript */
+body.apprendre-javascript {
+    background-image: url('../images/javascript-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Apprendre SQL */
+body.apprendre-sql {
+    background-image: url('../images/sql-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Apprendre PHP */
+body.apprendre-php {
+    background-image: url('../images/php-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Pour la page Apprendre Python */
+body.apprendre-python {
+    background-image: url('../images/python-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Overlay pour masquer l'arrière-plan */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+/* Formulaires */
+#formulaire-inscription,
+#formulaire-connexion {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    width: 300px;
+}
+
+#formulaire-inscription h3,
+#formulaire-connexion h3 {
+    margin-top: 0;
+}
+
+#formulaire-inscription label,
+#formulaire-connexion label {
+    display: block;
+    margin-top: 10px;
+}
+
+#formulaire-inscription input,
+#formulaire-connexion input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#formulaire-inscription button,
+#formulaire-connexion button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#formulaire-inscription button:hover,
+#formulaire-connexion button:hover {
+    background-color: #0056b3;
+}
+
+/* Styles des boutons "S'inscrire" et "Se connecter" */
+header button {
+    background-color: #007bff; /* Couleur bleue */
+    color: white; /* Texte blanc */
+    border: none; /* Pas de bordure */
+    padding: 10px 20px; /* Espacement interne */
+    margin-left: 10px; /* Espacement entre les boutons */
+    border-radius: 5px; /* Coins arrondis */
+    font-size: 14px; /* Taille du texte */
+    cursor: pointer; /* Curseur de pointeur */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Ombre */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Transition pour les effets */
+}
+
+/* Effet hover sur les boutons */
+header button:hover {
+    background-color: #0056b3; /* Couleur bleue foncée */
+    transform: scale(1.05); /* Agrandissement léger */
+}
+
+/* Effet actif (quand on clique) */
+header button:active {
+    transform: scale(0.95); /* Réduction légère */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Réduction de l'ombre */
+}
+
+#video1 {
+width: 50% !important;
+max-width: 600px; /* Ajustement sur grands écrans */
+height: 400px;
+display: block;
+margin: 10px auto;
+ }
+
+
+
+#video2 {
+    width: 50% !important;
+    max-width: 600px; /* Ajustement sur grands écrans */
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
